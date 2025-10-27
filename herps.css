@@ -1,0 +1,28 @@
+body {
+    margin:0;
+}
+.header {
+background-color: rgb(144, 190, 255);
+padding: 20px;
+padding-bottom:0;
+margin-bottom:0;
+}
+.main-content {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: left;
+
+}
+.side-nav{
+    padding:20px;
+    background-color: rgb(132, 132, 232);
+    margin-left: 20px;
+}
+.main {
+    padding:20px;
+    background-color: rgb(107, 221, 122);
+}
+.footer {
+    background-color: rgb(147, 77, 163);
+
+}

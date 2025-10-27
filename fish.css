@@ -1,0 +1,26 @@
+body {
+    margin:0;
+}
+.header {
+background-color: aquamarine;
+padding: 20px;
+padding-bottom:0;
+margin-bottom:0;
+}
+.main-content {
+    display: flex;
+
+}
+.side-nav{
+    padding:20px;
+    background-color: aqua;
+    margin-right: 20px;
+}
+.main {
+    padding:20px;
+    background-color: cornflowerblue;
+}
+.footer {
+    background-color: rgb(131, 163, 77);
+
+}
